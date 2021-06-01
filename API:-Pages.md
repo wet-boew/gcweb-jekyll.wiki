@@ -52,7 +52,6 @@ Type of layout to use for the content. Available options:
 - core
 - default
 - fluid
-- post (set by default in the `_post` folder )
 - layout-home
 - layout-servermesssage
 - layout-splashpage
